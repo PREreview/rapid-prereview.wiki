@@ -1,4 +1,4 @@
-# Welcome to the Mozilla-sponsored Summer 2020 Prereview Sprint!
+# Welcome to the Mozilla-sponsored Summer 2020 PREreview Sprint!
 
 As you may know, last year PREreview and Outbreak Science joined forces to build an open-source platform to host community reviews of preprints with topics related to outbreaks. We released the first version of the site, [Outbreak Science Rapid PREreview (OSrPRE)](https://outbreaksci.prereview.org) on January 1st. Briefly after, the COVID-19 pandemic started and suddenly the number of preprints published on preprint servers took off like never before (check out [this nice visualization](https://github.com/nicholasmfraser/covid19_preprints) of the number of preprints on COVID-19 since January). Now more than ever we need to mobilize communities of researchers to work collaboratively and help each other vet this massive amount of research output. This is a great opportunity to prove that together, we can do more — in open source and open science!
 
