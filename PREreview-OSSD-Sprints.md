@@ -4,7 +4,7 @@ As you may know, last year PREreview and Outbreak Science joined forces to build
 
 We are working with a group of Open Access publishers on an initiative to encourage researchers to rapidly review COVID-19 preprints and on workflows that can seamlessly link community preprint reviews to editorial reviewing processes. We would love to engage the open-source community in this work. WE NEED YOUR HELP! 
  
-**When**: July 7-10 *
+**When**: July - Early August 2020
 
 **What**: The goal of the Sprint is to work on improving the OSrPRE platform, in particular, views and feeds of the prereview content (preprints, prereview requests, prereviews, etc) to enable more engagement on topic specific content, e.g. COVID19 (and other outbreaks) as well as other general improvements.
 
