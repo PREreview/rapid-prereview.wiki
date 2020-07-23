@@ -13,4 +13,4 @@ We are working with a group of Open Access publishers on an initiative to encour
 **How**: Recommended issues are tagged as [Mozilla 2020 Sprints](https://github.com/PREreview/rapid-prereview/labels/Mozilla%202020%20Sprints)  and some may additionally be tagged to indicate issues that are [good entry points for those new to the project](https://github.com/PREreview/rapid-prereview/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). We have resources to provide bounties for issues and are currently looking into issue bounty tools. Check the sprint page for more details. Join us in Slack (#prereview-software) for assistance, to discuss the project, and to get to know the team!
 
 ## Contribution Guidelines
-**Coming soon!**
+Information on contributing to the project can be found [here](https://github.com/PREreview/rapid-prereview/blob/master/CONTRIBUTING.md).
